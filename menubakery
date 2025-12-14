@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Restaurant's Menu </title>
+    </head>
+    <body>
+        <header> 
+            <img id = 'header-img'src = 'https://i.pinimg.com/736x/a1/ff/37/a1ff377331aa34f7440c755ee7c27e01.jpg' alt = 'RESTAURANT'>
+            <h1> Medi's Bakery & Cafe </h1>
+            <nav>
+            <h2>Navigation</h2>
+            <ul>
+                <li><a href="#menu"> Menu </a>
+                <li><a href="#order-form"> Order-form </a>
+            </ul>
+        </nav>
+        </header>
+        <main>
+            <section id="menu">
+                <h2>MENU </h2>
+                <article>
+                    <img src = 'https://i.pinimg.com/736x/39/73/e1/3973e125c9ec79c12c490289d3a7fe28.jpg'> 
+                    <h3> Croissant </h3>
+                    <p> A buttery, flaky, viennoiserie pastry named for its crescent shape. Made from a layered yeast-leavened dough. Perfect for breakfast or a light snack. </p>
+                    <p> <i>Croissant - $3.00</i></p>
+                </article>
+                <article>
+                    <img src = 'https://i.pinimg.com/1200x/61/36/8a/61368a2b863f390224c8c39cb39f3c49.jpg'> 
+                    <h3> Muffin </h3>
+                    <p> A small domed spongy cake made with eggs and baking powder. Often enjoyed as a breakfast item or snack, muffins can be sweet or savory. </p>
+                    <p> <i>Muffin - $2.50</i></p>
+                </article>
+                <article>
+                    <img src = 'https://i.pinimg.com/1200x/d9/cd/cd/d9cdcd8886ea77927a53b684b755e157.jpg'>
+                    <h3> Baguette </h3>
+                    <p> A long, thin loaf of French bread that is known for its crispy crust and soft interior. Perfect for sandwiches or as a side with meals. </p>        
+                    <p> <i>Baguette - $4.00 </i></p>
+                </article>
+                <article>
+                    <img src = 'https://i.pinimg.com/1200x/01/0a/9e/010a9e037aa96ea7dab9389b4f10b5f1.jpg'>
+                    <h3> Sourdough Bread </h3>
+                    <p> A type of bread made by the fermentation of dough using naturally occurring lactobacilli and yeast. Known for its tangy flavor and chewy texture. </p>          
+                    <p> <i>Sourdough Bread - $5.00 </i></p>
+                </article>
+            </section>
+            <section id="order-form">
+                <h2> Place your order! </h2>
+                <form>
+                    <div>
+                        <label> Croissant: </label> <input type = 'number' min = '0'> <br><br>
+                        Sides: <br>
+                        <label><input type = 'radio' name = 'Croissant'> Avocado and Salmon </label><br>
+                        <label><input type = 'radio' name = 'Croissant'> Berries </label><br>
+                        <label><input type = 'radio' name = 'Croissant'> Nutella </label> <br>
+                        <label><input type = 'checkbox' name = 'Croissant'> Extra avocado/salmon/berries/nutella </label><br>
+                        <br><br>
+                    </div>
+                    <div>
+                        <label> Muffin: </label> <input type = 'number' min = '0'> <br><br>
+                        Sides: <br>
+                        <label><input type = 'radio' name = 'Muffin'> Vanilla </label><br>
+                        <label><input type = 'radio' name = 'Muffin'> Strawberry </label><br>
+                        <label><input type = 'radio' name = 'Muffin'> Nutella</label><br>
+                        <label><input type = 'checkbox' name = 'Muffin'> Extra chocolate </label><br>
+                        <br><br>
+                    </div>
+                    <div>
+                        <label> Baguette: </label> <input type = 'number' min = '0'> <br><br>
+                        Sides: <br>
+                        <label><input type = 'radio' name = 'Baguette'> Butter </label><br>
+                        <label><input type = 'radio' name = 'Baguette'> Toasted </label><br>
+                        <label><input type = 'radio' name = 'Baguette'> Nutella </label><br>
+                        <label><input type = 'checkbox' name = 'Baguette'> Extra butter/nutella </label><br>
+                        <br><br>
+                    </div>
+                    <div>
+                        <label> Sourdough Bread: </label> <input type = 'number' min = '0'> <br><br>
+                        Sides: <br>
+                        <label><input type = 'radio' name = 'Sourdough'> Avocado and Salmon </label> <br>
+                        <label><input type = 'radio' name = 'Sourdough'> Butter </label><br>
+                        <label><input type = 'radio' name = 'Sourdough'> Nutella </label> <br>
+                        <label><input type = 'checkbox' name = 'Croissant'> Extra avocado/salmon/berries/nutella </label><br>
+                        <label> For special Requests: </label><textarea id = 'special_instructions' placeholder = 'Special Instructions'> </textarea>
+                        <br><br>
+                        <input type = 'submit' value = 'Go To Checkout'>
+                    </div>
+                </form>
+            </section>
+        </main>
+        <footer>
+            <p> Made with love by medikovvka </p>
+        </footer>
+    </body>
+</html>
+                        
